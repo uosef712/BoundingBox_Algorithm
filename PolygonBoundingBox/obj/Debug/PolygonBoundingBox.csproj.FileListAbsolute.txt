@@ -1,0 +1,34 @@
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csprojResolveAssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U11] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.AssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.CoreCompileInputs.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[SOLUTION]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.AssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.CoreCompileInputs.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[U] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.AssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.CoreCompileInputs.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\D&C\[244] PolygonBoundingBox\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.pdb
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe.config
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.exe
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\bin\Debug\PolygonBoundingBox.pdb
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.AssemblyReference.cache
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.csproj.CoreCompileInputs.cache
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.exe
+D:\third2027'\Algo\assighment\[TEMPLATE]\PolygonBoundingBox\obj\Debug\PolygonBoundingBox.pdb
